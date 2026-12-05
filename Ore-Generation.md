@@ -76,22 +76,22 @@ Blocks that must be loaded for this ore vein to generate. If this setting is lef
 - `meta` - The blockstate metadata.
 
 ### `minVeins`
-The minimum number of ore veins that can spawn in each chunk. Must be greater than or equal to 0 and less than `maxVeins`.
+The minimum number of ore veins that can spawn in each chunk. Must be greater than or equal to 0 and less than or equal to `maxVeins`.
 
 ### `maxVeins`
-The maximum number of ore veins that can spawn in each chunk. Must be greater than 0 and less than `minVeins`.
+The maximum number of ore veins that can spawn in each chunk. Must be greater than 0 and greater than or equal to `minVeins`.
 
 ### `veinChance`
 The chance each individual ore vein will spawn. This value must be greater than 0 and less than or equal to 1.0.
 
 ### `minY`
-The minimum y-level this ore vein can spawn. Must be greater than 0, less than 256, and less than `maxY`.
+The minimum y-level this ore vein can spawn. Must be greater than 0, less than 256, and less than or equal to `maxY`.
 
 ### `maxY`
-The maximum y-level this ore vein can spawn. Must be greater than 0, less than 256, and less than `minY`.
+The maximum y-level this ore vein can spawn. Must be greater than 0, less than 256, and greater than or equal to `minY`.
 
 ### `minVeinSize`
-The minimum number of ores that a vein of this type can generate with. Must be greater than 0 and less than `maxVeinSize`.
+The minimum number of ores that a vein of this type can generate with. Must be greater than 0 and less or equal to `maxVeinSize`.
 
 ### `maxVeinSize`
-The maximum number of ores that a vein of this type can generate with. Must be greater than 0 and less than `minVeinSize`.
+The maximum number of ores that a vein of this type can generate with. Must be greater than 0 and greater than or equal to `minVeinSize`.
